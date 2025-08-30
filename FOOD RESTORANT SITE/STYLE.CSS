@@ -1,0 +1,83 @@
+html{
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+p{
+    font-size: 3vw;
+    
+}
+h2{
+    font-size: 3vw;
+    
+}
+h1{
+    font-size: 3vw;
+}
+#resto{
+    color: rgb(5, 51, 70);
+   
+
+}
+h2{
+    color:rgb(5, 51, 70);
+    text-align: center;
+}
+#form{
+    align-items: center;
+    border-style: hidden;
+    border-width: 1vw;
+    width: 80%;
+    margin-left: 20%;
+    
+}
+fieldset{
+    height: 30vw;
+    margin-left: 10%;
+    margin-right: 30%;
+    
+   
+}
+input{
+    margin-top: 3%;
+    margin-left: 1%;
+    
+   
+}
+textarea{
+    margin-top: 3%;
+     margin-left: 1%;
+     text-align: center;
+}
+#submit{
+    border-style: hidden;
+    font-style: italic;
+    margin-right: 10%;
+    margin-top: 10%;
+    
+}
+#reset{
+    border-style: hidden;
+    font-style: italic;
+}
+#first name{
+     margin-top: 10%;
+     text-align: center;
+
+}
+#last name{
+     margin-top: 10%;
+     text-align: center;
+
+}
+#phone{
+    margin-top: 10%;
+    text-align: center;
+}
+#suggesion{
+    margin-top: 10%;
+    text-align: center;
+}
+#leg{
+    text-align: center;
+}
